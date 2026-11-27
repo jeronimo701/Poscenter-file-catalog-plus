@@ -1,3 +1,5 @@
+![Poscenter-file-catalog-plus — обложка проекта](docs/banner.svg)
+
 # POScenter Files — поиск и загрузка без лишних кликов
 
 **Tampermonkey · 1.1.1 · Jeronimo701**
